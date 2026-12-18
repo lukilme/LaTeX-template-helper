@@ -1,0 +1,21 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[brazil]{babel}
+\usepackage{graphicx}
+\usepackage{float}
+
+\title{Documento Modular}
+\author{Autor}
+\date{\today}
+\usepackage[backend=biber, style=ieee]{biblatex}
+\addbibresource{referencias.bib}
+
+\begin{document}
+\maketitle
+
+\input{src/introduction}
+\input{src/development}
+\input{src/conclusion}
+
+\printbibliography{}
+\end{document}

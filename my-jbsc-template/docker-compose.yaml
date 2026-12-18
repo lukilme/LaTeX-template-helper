@@ -1,0 +1,14 @@
+services:
+  latex:
+    build: .
+    working_dir: /workspace
+
+    user: "${LOCAL_UID:-1000}:${LOCAL_GID:-1000}"
+
+    environment:
+      HOME: /workspace/.latex-cache
+
+    volumes:
+      - .:/workspace
+
+    command: ["make", "all"]

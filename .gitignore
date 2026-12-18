@@ -1,0 +1,10 @@
+*.run.xml
+*.log
+*.fls
+*.bcf
+*.bbl
+*.blg
+*.fdb_latexmk
+*.aux
+build/
+my-jbsc-template/.latex-cache/
